@@ -1,6 +1,6 @@
-When moonraker introduced its database capabilities and therefore printer names were stored in them from there on, KIAUH wasn't updated fast enough to respect that changes in regards to multi-instance setups. Therefor manual intervention is necessary in that case.
+When Moonraker introduced its database capabilities and therefore printer names were stored in them from there on, KIAUH wasn't updated fast enough to respect that changes in regards to multi-instance setups. Therefor manual intervention is necessary in that case.
 
-So in case you experience the issue that renaming for example printer_1 causes to rename printer_2 (3..4..n) too, you have to do the following:
+### So in case you experience the issue that renaming for example printer_1 causes to rename printer_2 (3..4..n) too, you have to do the following:
 
 Unless you don't want to delete your existing moonraker.conf files you have to edit them manually and add different `database_path` parameters to the configs. Otherwise, if you don't have customized your moonraker.confs any further any use them in their default state, you can also just delete them and re-install moonraker with KIAUH again. That's your choice.
 
