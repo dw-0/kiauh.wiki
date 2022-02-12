@@ -1,4 +1,4 @@
-**On this wiki page i will briefly explain how to create a G-Code macro in Klipper for creating commits and pushing them to github.\
+**On this wiki page i will briefly explain how to create a G-Code macro in Klipper for creating commits and pushing them to github.
 This will enable you to backup your printers configuration with a simple g-code macro and/or the click of a single button.**
 
 ## **Disclaimer:**
