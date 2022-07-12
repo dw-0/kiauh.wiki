@@ -28,7 +28,7 @@ Doing this by hand is a possible way. It's not big of a deal and if you are fami
 
 ---
 
-## **Step 1️:**
+## **Step 1:**
 First of all we need to install the G-Code Shell Command extension for Klipper.\
 Please have a look at the [G-Code Shell Command Extension Doc](https://github.com/th33xitus/kiauh/blob/master/docs/gcode_shell_command.md).\
 You can either do this by copying the `gcode_shell_command.py` from the KIAUH resources folder to `klipper/klippy/extras`.\
