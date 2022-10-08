@@ -1,1 +1,1 @@
-Welcome to the kiauh wiki!
+Welcome to the KIAUH Wiki!
